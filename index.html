@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Barber Jazi — Dearborn, MI</title>
+  <meta name="description" content="Fresh cuts and clean fades in Dearborn, Michigan. Book with Barber Jazi on Booksy. Also shop STRUCT hair care products." />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/tabler-icons.min.css" />
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; background: #0a0f14; color: #fff; }
+    nav { display: flex; justify-content: space-between; align-items: center; padding: 1.2rem 2rem; border-bottom: 0.5px solid #1a2a38; position: sticky; top: 0; background: #0a0f14; z-index: 10; }
+    .nav-logo { font-size: 18px; font-weight: 500; letter-spacing: 2px; text-transform: uppercase; color: #A5D7F7; }
+    .nav-links { display: flex; gap: 2rem; list-style: none; }
+    .nav-links a { color: #7aaec9; text-decoration: none; font-size: 14px; letter-spacing: 1px; text-transform: uppercase; transition: color 0.2s; }
+    .nav-links a:hover { color: #A5D7F7; }
+    .nav-cta { background: #A5D7F7; color: #0a0f14; padding: 0.5rem 1.2rem; border-radius: 4px; font-size: 13px; font-weight: 500; text-decoration: none; letter-spacing: 1px; text-transform: uppercase; }
+    .hero { display: grid; grid-template-columns: 1fr 1fr; min-height: 90vh; }
+    .hero-left { display: flex; flex-direction: column; justify-content: center; padding: 4rem 3rem; border-right: 0.5px solid #1a2a38; }
+    .hero-tag { font-size: 11px; letter-spacing: 3px; text-transform: uppercase; color: #A5D7F7; margin-bottom: 1.5rem; }
+    .hero-title { font-size: 56px; font-weight: 500; line-height: 1.05; margin-bottom: 1.5rem; }
+    .hero-title span { color: #A5D7F7; }
+    .hero-subtitle { font-size: 15px; color: #7aaec9; line-height: 1.7; margin-bottom: 2.5rem; max-width: 380px; }
+    .hero-buttons { display: flex; gap: 1rem; flex-wrap: wrap; }
+    .btn-primary { background: #A5D7F7; color: #0a0f14; padding: 0.8rem 1.8rem; border-radius: 4px; font-size: 13px; font-weight: 500; text-decoration: none; letter-spacing: 1px; text-transform: uppercase; }
+    .btn-secondary { border: 0.5px solid #A5D7F7; color: #A5D7F7; padding: 0.8rem 1.8rem; border-radius: 4px; font-size: 13px; font-weight: 500; text-decoration: none; letter-spacing: 1px; text-transform: uppercase; }
+    .hero-right { background: #0d1a24; display: flex; align-items: center; justify-content: center; min-height: 400px; }
+    .hero-image-placeholder { width: 100%; height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 1rem; min-height: 400px; }
+    .hero-icon { font-size: 80px; color: #A5D7F7; opacity: 0.15; }
+    .hero-label { font-size: 11px; letter-spacing: 3px; color: #2a4a62; text-transform: uppercase; }
+    .stats { display: grid; grid-template-columns: repeat(3, 1fr); border-top: 0.5px solid #1a2a38; border-bottom: 0.5px solid #1a2a38; }
+    .stat { padding: 2rem; text-align: center; border-right: 0.5px solid #1a2a38; }
+    .stat:last-child { border-right: none; }
+    .stat-number { font-size: 36px; font-weight: 500; color: #A5D7F7; margin-bottom: 0.3rem; }
+    .stat-label { font-size: 12px; color: #4a7a9b; letter-spacing: 2px; text-transform: uppercase; }
+    .section { padding: 5rem 3rem; }
+    .section-tag { font-size: 11px; letter-spacing: 3px; text-transform: uppercase; color: #A5D7F7; margin-bottom: 1rem; }
+    .section-title { font-size: 36px; font-weight: 500; margin-bottom: 3rem; }
+    .services-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px; background: #1a2a38; border: 0.5px solid #1a2a38; }
+    .service-card { background: #0a0f14; padding: 2rem; transition: background 0.2s; }
+    .service-card:hover { background: #0d1a24; }
+    .service-icon { font-size: 24px; margin-bottom: 1rem; color: #A5D7F7; }
+    .service-name { font-size: 16px; font-weight: 500; margin-bottom: 0.5rem; }
+    .service-desc { font-size: 13px; color: #4a7a9b; line-height: 1.6; margin-bottom: 1rem; }
+    .service-price { font-size: 22px; font-weight: 500; color: #A5D7F7; }
+    .divider { height: 0.5px; background: #1a2a38; }
+    .products-section { padding: 5rem 3rem; background: #0d1520; }
+    .products-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1px; background: #1a2a38; border: 0.5px solid #1a2a38; }
+    .product-card { background: #0d1520; padding: 2.5rem; display: flex; justify-content: space-between; align-items: center; transition: background 0.2s; }
+    .product-card:hover { background: #0f1c2c; }
+    .product-info { flex: 1; }
+    .product-tag { font-size: 10px; letter-spacing: 3px; text-transform: uppercase; color: #A5D7F7; margin-bottom: 0.8rem; }
+    .product-name { font-size: 20px; font-weight: 500; margin-bottom: 0.5rem; }
+    .product-desc { font-size: 13px; color: #4a7a9b; line-height: 1.6; margin-bottom: 1.2rem; }
+    .product-price { font-size: 18px; font-weight: 500; color: #A5D7F7; margin-bottom: 1rem; }
+    .product-btn { display: inline-block; border: 0.5px solid #A5D7F7; color: #A5D7F7; padding: 0.5rem 1.2rem; border-radius: 4px; font-size: 12px; text-decoration: none; letter-spacing: 1px; text-transform: uppercase; }
+    .product-icon { font-size: 60px; color: #A5D7F7; opacity: 0.06; margin-left: 2rem; }
+    .cta-section { padding: 6rem 3rem; text-align: center; border-top: 0.5px solid #1a2a38; background: #0a0f14; }
+    .cta-title { font-size: 48px; font-weight: 500; margin-bottom: 1rem; }
+    .cta-title span { color: #A5D7F7; }
+    .cta-sub { font-size: 15px; color: #4a7a9b; margin-bottom: 2.5rem; }
+    .social-row { display: flex; gap: 1.5rem; justify-content: center; margin-top: 2rem; flex-wrap: wrap; }
+    .social-link { color: #4a7a9b; text-decoration: none; font-size: 12px; letter-spacing: 2px; text-transform: uppercase; transition: color 0.2s; display: flex; align-items: center; gap: 6px; }
+    .social-link:hover { color: #A5D7F7; }
+    footer { padding: 2rem 3rem; border-top: 0.5px solid #1a2a38; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem; }
+    .footer-logo { font-size: 14px; font-weight: 500; letter-spacing: 2px; text-transform: uppercase; color: #A5D7F7; }
+    .footer-copy { font-size: 12px; color: #2a4a62; }
+    @media (max-width: 768px) {
+      .hero { grid-template-columns: 1fr; }
+      .hero-right { display: none; }
+      .hero-title { font-size: 36px; }
+      .services-grid { grid-template-columns: 1fr; }
+      .products-grid { grid-template-columns: 1fr; }
+      .nav-links { display: none; }
+      .cta-title { font-size: 32px; }
+    }
+  </style>
+</head>
+<body>
+
+<nav>
+  <div class="nav-logo">Barber Jazi</div>
+  <ul class="nav-links">
+    <li><a href="#services">Services</a></li>
+    <li><a href="#products">Products</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <a href="https://booksy.com/en-us/946891_barber-jazi_barber-shop_23794_dearborn#ba_s=seo" class="nav-cta">Book now</a>
+</nav>
+
+<section class="hero">
+  <div class="hero-left">
+    <p class="hero-tag">Dearborn, Michigan</p>
+    <h1 class="hero-title">Precision cuts.<br><span>Every time.</span></h1>
+    <p class="hero-subtitle">Clean fades, sharp lines, and a vibe that hits different. Book your seat with Barber Jazi — Dearborn's go-to barber.</p>
+    <div class="hero-buttons">
+      <a href="https://booksy.com/en-us/946891_barber-jazi_barber-shop_23794_dearborn#ba_s=seo" class="btn-primary">Book a cut</a>
+      <a href="https://barberjazi.com/collections/all" class="btn-secondary">Shop STRUCT</a>
+    </div>
+  </div>
+  <div class="hero-right">
+    <div class="hero-image-placeholder">
+      <!-- Replace this div with an <img> tag of your own photo -->
+      <i class="ti ti-scissors hero-icon" aria-hidden="true"></i>
+      <p class="hero-label">Add your photo here</p>
+    </div>
+  </div>
+</section>
+
+<div class="stats">
+  <div class="stat">
+    <div class="stat-number">500+</div>
+    <div class="stat-label">Happy clients</div>
+  </div>
+  <div class="stat">
+    <div class="stat-number">5★</div>
+    <div class="stat-label">Average rating</div>
+  </div>
+  <div class="stat">
+    <div class="stat-number">3+</div>
+    <div class="stat-label">Years cutting</div>
+  </div>
+</div>
+
+<section class="section" id="services">
+  <p class="section-tag">What we offer</p>
+  <h2 class="section-title">Services</h2>
+  <div class="services-grid">
+    <div class="service-card">
+      <div class="service-icon"><i class="ti ti-scissors" aria-hidden="true"></i></div>
+      <div class="service-name">Haircut + fade</div>
+      <div class="service-desc">Clean taper or skin fade tailored to your style.</div>
+      <div class="service-price">$35</div>
+    </div>
+    <div class="service-card">
+      <div class="service-icon"><i class="ti ti-tools" aria-hidden="true"></i></div>
+      <div class="service-name">Beard trim</div>
+      <div class="service-desc">Sharp lines, defined shape, clean finish.</div>
+      <div class="service-price">$20</div>
+    </div>
+    <div class="service-card">
+      <div class="service-icon"><i class="ti ti-sparkles" aria-hidden="true"></i></div>
+      <div class="service-name">Cut + beard combo</div>
+      <div class="service-desc">Full service — look fresh from head to jaw.</div>
+      <div class="service-price">$50</div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<section class="products-section" id="products">
+  <p class="section-tag">STRUCT by Barber Jazi</p>
+  <h2 class="section-title">Hair care, elevated</h2>
+  <div class="products-grid">
+    <div class="product-card">
+      <div class="product-info">
+        <div class="product-tag">STRUCT</div>
+        <div class="product-name">Texturing styling comb</div>
+        <div class="product-desc">Precision styling in your hands. Built for the modern man.</div>
+        <div class="product-price">$6.99</div>
+        <a href="https://barberjazi.com/products/texturing-styling-comb" class="product-btn">Shop now</a>
+      </div>
+      <i class="ti ti-comb product-icon" aria-hidden="true"></i>
+    </div>
+    <div class="product-card">
+      <div class="product-info">
+        <div class="product-tag">STRUCT</div>
+        <div class="product-name">Wide tooth comb</div>
+        <div class="product-desc">Detangle, define, and style without the breakage.</div>
+        <div class="product-price">$5.99</div>
+        <a href="https://barberjazi.com/products/wide-tooth-comb" class="product-btn">Shop now</a>
+      </div>
+      <i class="ti ti-comb product-icon" aria-hidden="true"></i>
+    </div>
+  </div>
+</section>
+
+<section class="cta-section" id="contact">
+  <h2 class="cta-title">Ready to get <span>fresh?</span></h2>
+  <p class="cta-sub">Book your appointment online — quick, easy, no waiting.</p>
+  <a href="https://booksy.com/en-us/946891_barber-jazi_barber-shop_23794_dearborn#ba_s=seo" class="btn-primary" style="font-size: 14px; padding: 1rem 2.5rem; display: inline-block;">Book with Barber Jazi</a>
+  <div class="social-row">
+    <a href="https://www.instagram.com/barber.jazi/" class="social-link"><i class="ti ti-brand-instagram" aria-hidden="true"></i> Instagram</a>
+    <a href="https://www.tiktok.com/@barber.jazi" class="social-link"><i class="ti ti-brand-tiktok" aria-hidden="true"></i> TikTok</a>
+    <a href="https://www.youtube.com/@barberjazi" class="social-link"><i class="ti ti-brand-youtube" aria-hidden="true"></i> YouTube</a>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-logo">Barber Jazi × STRUCT</div>
+  <div class="footer-copy">© 2026 Barber Jazi. Dearborn, MI.</div>
+</footer>
+
+</body>
+</html>
